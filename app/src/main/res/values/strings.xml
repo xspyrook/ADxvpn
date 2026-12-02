@@ -1,0 +1,97 @@
+<resources>
+    <string name="app_name">درع الإعلانات</string>
+    <string name="app_subtitle">AdShield</string>
+
+    <!-- Navigation -->
+    <string name="nav_home">الحماية</string>
+    <string name="nav_activity">السجل</string>
+    <string name="nav_apps">التطبيقات</string>
+    <string name="nav_rules">القواعد</string>
+    <string name="nav_settings">الإعدادات</string>
+
+    <!-- Notification -->
+    <string name="vpn_notification_channel_name">حماية درع الإعلانات</string>
+    <string name="vpn_notification_channel_desc">إشعار مستمر لحالة التصفية المحلية لطلبات DNS</string>
+    <string name="vpn_notification_title_active">درع الإعلانات نشط</string>
+    <string name="vpn_notification_text_active">تم حجب %1$d إعلان ومتتبع • موفّر %2$s</string>
+    <string name="vpn_notification_action_stop">إيقاف الحماية</string>
+
+    <!-- Home Dashboard -->
+    <string name="status_protected">الحماية مفعّلة</string>
+    <string name="status_connecting">جارٍ الاتصال...</string>
+    <string name="status_unprotected">الحماية متوقفة</string>
+    <string name="status_protected_desc">يتم فحص طلبات DNS محلياً دون إرسال بياناتك لأي خادم خارجي</string>
+    <string name="status_unprotected_desc">اضغط على زر الدرع لتفعيل الحماية الفورية عبر الشبكة المحلية</string>
+    <string name="action_enable_protection">تفعيل الحماية</string>
+    <string name="action_disable_protection">إيقاف الحماية</string>
+    <string name="metric_blocked_ads">الإعلانات المحجوبة</string>
+    <string name="metric_blocked_trackers">المتتبعات المحجوبة</string>
+    <string name="metric_data_saved">البيانات الموفّرة</string>
+    <string name="metric_total_queries">إجمالي الطلبات</string>
+    <string name="card_engine_details">تفاصيل محرك التصفية</string>
+    <string name="label_dns_protocol">بروتوكول DNS</string>
+    <string name="label_active_rules">النطاقات المحظورة</string>
+    <string name="label_network_state">الشبكة الحالية</string>
+    <string name="network_wifi">Wi-Fi</string>
+    <string name="network_cellular">بيانات الهاتف</string>
+    <string name="network_other">متصل</string>
+    <string name="network_offline">غير متصل</string>
+    <string name="error_vpn_permission_denied">لم يتم منح إذن الشبكة المحلية (VPN). يرجى الموافقة لتشغيل الحماية.</string>
+
+    <!-- Activity Log -->
+    <string name="activity_title">سجل النشاط المباشر</string>
+    <string name="activity_search_hint">ابحث عن نطاق أو تطبيق...</string>
+    <string name="filter_all">الكل</string>
+    <string name="filter_blocked">محجوب</string>
+    <string name="filter_allowed">مسموح</string>
+    <string name="badge_blocked">محجوب</string>
+    <string name="badge_allowed">مسموح</string>
+    <string name="action_whitelist_domain">سماح</string>
+    <string name="action_block_domain">حظر</string>
+    <string name="action_clear_logs">مسح السجل</string>
+    <string name="empty_logs_title">لا توجد طلبات DNS مسجّلة بعد</string>
+    <string name="empty_logs_desc">عند تفعيل الحماية وتصفح التطبيقات، ستظهر طلبات DNS هنا لحظياً.</string>
+    <string name="snackbar_domain_whitelisted">تمت إضافة %1$s إلى القائمة البيضاء</string>
+    <string name="snackbar_domain_blocked">تمت إضافة %1$s إلى قائمة الحظر</string>
+
+    <!-- App Exclusion -->
+    <string name="apps_title">استثناء التطبيقات</string>
+    <string name="apps_subtitle">اختر التطبيقات أو الألعاب التي ترغب في استثنائها من التصفية</string>
+    <string name="apps_search_hint">ابحث باسم التطبيق أو الحزمة...</string>
+    <string name="apps_excluded_count">تطبيقات مستثناة: %1$d</string>
+    <string name="apps_restart_hint">سيتم تطبيق تغييرات الاستثناء فوراً على نفق VPN النشط</string>
+    <string name="empty_apps_title">لم يتم العثور على تطبيقات</string>
+    <string name="empty_apps_desc">جرّب البحث بكلمة مختلفة أو تحقق من التطبيقات المثبتة.</string>
+
+    <!-- Blocklists & Custom Rules -->
+    <string name="rules_title">قوائم الحجب والقواعد</string>
+    <string name="rules_categories_section">فئات التصفية المحلية</string>
+    <string name="rules_custom_section">القواعد المخصصة</string>
+    <string name="action_update_lists">تحديث القوائم</string>
+    <string name="action_add_rule">إضافة قاعدة</string>
+    <string name="label_domain_input">اسم النطاق (مثال: ads.example.com)</string>
+    <string name="label_rule_type_block">حظر النطاق</string>
+    <string name="label_rule_type_allow">السماح (القائمة البيضاء)</string>
+    <string name="error_invalid_domain">يرجى إدخال اسم نطاق صحيح مثل example.com</string>
+    <string name="list_updated_message">تم تحديث القوائم المحلية بنجاح (%1$d نطاق)</string>
+    <string name="list_update_failed">تعذر الاتصال بتحديث الشبكة، تم الإبقاء على القوائم المحلية</string>
+
+    <!-- Settings & Diagnostics -->
+    <string name="settings_title">الإعدادات والتشخيص</string>
+    <string name="settings_dns_section">خادم DNS المشفر والموثوق</string>
+    <string name="settings_behavior_section">سلوك الخدمة والتشغيل</string>
+    <string name="settings_battery_section">العمل في الخلفية وتوفير الطاقة (Doze)</string>
+    <string name="setting_auto_start">التشغيل التلقائي عند إعادة التشغيل</string>
+    <string name="setting_auto_start_desc">تفعيل الحماية تلقائياً بعد إقلاع الجهاز</string>
+    <string name="setting_dark_mode">المظهر</string>
+    <string name="theme_system">تلقائي (النظام)</string>
+    <string name="theme_dark">الوضع الليلي</string>
+    <string name="theme_light">الوضع النهاري</string>
+    <string name="battery_exempted">مستثنى من تحسين البطارية</string>
+    <string name="battery_not_exempted">خاضع لتحسين البطارية (قد يتوقف في الخلفية)</string>
+    <string name="battery_guide_desc">لضمان استمرار عمل درع الإعلانات بسلاسة أثناء وضع Doze وتبديل الشبكات، يوصى باستثناء التطبيق من تحسين البطارية في إعدادات النظام.</string>
+    <string name="action_open_battery_settings">فتح إعدادات تحسين البطارية</string>
+    <string name="action_test_dns">فحص مطابقة DNS</string>
+    <string name="diagnostics_result_blocked">النتيجة: سيتم حجب %1$s محلياً</string>
+    <string name="diagnostics_result_allowed">النتيجة: مسموح بـ %1$s وسيمرر عبر %2$s</string>
+</resources>

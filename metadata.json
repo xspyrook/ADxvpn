@@ -1,0 +1,6 @@
+{
+  "name": "درع الإعلانات",
+  "description": "تطبيق أندرويد لحجب الإعلانات والمتتبعات محلياً باستخدام VpnService وDNS دون روت مع واجهة عربية كاملة.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
